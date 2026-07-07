@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="DesktopSwitcher.Agent/DesktopSwitcher.Agent.csproj" />
+  <Project Path="DesktopSwitcher.Service/DesktopSwitcher.Service.csproj" />
+  <Project Path="DesktopSwitcher.Shared/DesktopSwitcher.Shared.csproj" />
+</Solution>
